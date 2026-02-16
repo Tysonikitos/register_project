@@ -2,7 +2,7 @@ function save_data() {
     let name = document.getElementById("name").value;
     let lastName = document.getElementById("lastName").value;
 
-    fetch('http://127.0.0.1:8000/students', {
+    fetch('/api/students', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
