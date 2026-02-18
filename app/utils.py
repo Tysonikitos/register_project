@@ -18,3 +18,4 @@ def json_to_dict_list(fileName):
         return dict_list
     except(TypeError, ValueError, IOError) as e:
         print(f"Ошибка при преобразовании JSON в словарь: {e}")
+        return None
